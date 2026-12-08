@@ -1,7 +1,6 @@
 class Sqlang < Formula
   desc "Query and refactor source code with SQL"
   homepage "https://github.com/vitalics/sqlang"
-  version "0.2.0"
   license "MIT"
 
   on_macos do
